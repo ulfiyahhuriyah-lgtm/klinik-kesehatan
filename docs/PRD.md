@@ -1,4 +1,4 @@
-# PRD: API Reservasi Klinik
+﻿# PRD: API Reservasi Klinik
 
 Mata Kuliah Vibe Coding · Tugas Individu · Versi 1.0 · 13 Desember 2026
 
@@ -8,7 +8,7 @@ Mata Kuliah Vibe Coding · Tugas Individu · Versi 1.0 · 13 Desember 2026
 |---|---|
 | Nama proyek | Klinik Reservasi API |
 | Penyusun (nama, NIM) | [isi nama dan NIM] |
-| Repository | [isi link] |
+| Repository | https://github.com/ulfiyahhuriyah-lgtm/klinik-kesehatan |
 | Fokus tantangan | Anti double booking, generator slot otomatis, state machine status, RBAC |
 
 ## 2. Ringkasan
@@ -178,3 +178,4 @@ Kriteria penerimaan terpenuhi, tes lulus termasuk kasus gagal, kode AI sudah dir
 | Race condition pada booking | Transaksi `BEGIN IMMEDIATE` + unique index + tes 12 thread |
 | Kesalahan zona waktu | Satu zona (WITA) dan satu modul `clock` |
 | Scope creep | Fitur di luar bagian 5 tidak dikerjakan |
+
