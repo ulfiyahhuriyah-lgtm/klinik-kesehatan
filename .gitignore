@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/clinic.db
+backend/clinic.db-wal
+backend/clinic.db-shm
+.env

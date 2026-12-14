@@ -1,0 +1,5 @@
+starlette
+uvicorn
+pydantic
+PyJWT
+pytest
